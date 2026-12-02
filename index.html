@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,237 +5,144 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="PwELqiL1Gx_E-wSQfsyJjSgIc0oVtqH1-l9x9HDK3Uc" />
 <title>Nazanin Miryahyaei | Personal Website</title>
-
 <meta name="description" content="The personal website of Nazanin Miryahyaei — exploring artificial intelligence, creative projects, writing, mathematics and music.">
-<!--;.profile-photo {
-  width: 150px;
-  height: 150px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 4px solid #c8adff;
-  margin-bottom: 20px
-}-->
-<style>.profile-photo {
-  width: 150px;
-  height: 150px;
-  max-width: 150px;
-  object-fit: cover;
-  border-radius: 50%;
-  display: block;
-  margin: 0 auto 20px;
-}
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background: #101827;
-    color: #f5f5f5;
-    line-height: 1.8;
+    margin: 0; font-family: Arial, Helvetica, sans-serif;
+    background: #101827; color: #f5f5f5; line-height: 1.8;
 }
-
+.profile-photo {
+    width: 150px; height: 150px; max-width: 150px;
+    object-fit: cover; border-radius: 50%; display: block;
+    margin: 25px auto 0; border: 4px solid #c8adff;
+}
 header {
-    text-align: center;
-    padding: 90px 20px;
+    text-align: center; padding: 55px 20px 70px;
     background: linear-gradient(135deg, #182d4c, #51417c, #17243b);
 }
-
-header h1 {
-    font-size: 42px;
-    margin: 0 0 15px;
-    letter-spacing: 1px;
-}
-
-header p {
-    color: #e2dcf5;
-    font-size: 18px;
-}
-
+header h1 { font-size: 42px; margin: 0 0 15px; letter-spacing: 1px; }
+header p { color: #e2dcf5; font-size: 18px; }
 nav {
-    background: #192437;
-    padding: 18px;
-    text-align: center;
-    position: sticky;
-    top: 0;
-    z-index: 10;
+    background: #192437; padding: 18px; text-align: center;
+    position: sticky; top: 0; z-index: 10;
 }
-
-nav a {
-    color: #ddd;
-    text-decoration: none;
-    margin: 8px 12px;
-    display: inline-block;
-}
-
-nav a:hover {
-    color: #c8adff;
-}
-
-main {
-    max-width: 950px;
-    margin: 40px auto;
-    padding: 15px;
-}
-
+nav a { color: #ddd; text-decoration: none; margin: 8px 12px; display: inline-block; }
+nav a:hover { color: #c8adff; }
+main { max-width: 950px; margin: 40px auto; padding: 15px; }
 section {
-    background: #1c293c;
-    padding: 30px;
-    margin: 25px 0;
-    border-radius: 16px;
-    border: 1px solid #34445e;
+    background: #1c293c; padding: 30px; margin: 25px 0;
+    border-radius: 16px; border: 1px solid #34445e;
 }
-
-h2 {
-    color: #c8adff;
-    margin-top: 0;
+h2 { color: #c8adff; margin-top: 0; }
+.project { background: #25354c; padding: 20px; border-radius: 12px; margin: 15px 0; }
+.project h3 { color: #e2dcf5; }
+a { color: #c8adff; }
+.app-card {
+    display: flex; align-items: center; gap: 24px;
+    background: #25354c; padding: 24px; border-radius: 14px; margin-top: 18px;
 }
-
-.project {
-    background: #25354c;
-    padding: 20px;
-    border-radius: 12px;
-    margin: 15px 0;
+.app-art {
+    flex: 0 0 135px; width: 135px; height: 135px; border-radius: 28px;
+    display: grid; place-items: center; font-size: 68px;
+    background: radial-gradient(circle at 30% 25%, #f8dca0, #e99a67 48%, #9a5c9e 100%);
+    box-shadow: 0 10px 28px #080f1c88;
 }
-
-.project h3 {
-    color: #e2dcf5;
-}
-
-footer {
-    text-align: center;
-    padding: 35px 20px;
-    color: #aebbd0;
-    background: #192437;
-}
-
-a {
-    color: #c8adff;
-}
-
+.app-details { flex: 1; min-width: 0; }
+.app-details h3 { color: #e2dcf5; margin: 0 0 8px; }
+.app-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 12px; }
+.app-links a { display: inline-block; padding: 8px 14px; border: 1px solid #8e79bd; border-radius: 9px; text-decoration: none; }
+.app-links a:hover { background: #34445e; }
+footer { text-align: center; padding: 35px 20px; color: #aebbd0; background: #192437; }
 @media (max-width: 600px) {
-    header h1 {
-        font-size: 30px;
-    }
-
-    section {
-        padding: 22px;
-    }
+    header h1 { font-size: 30px; }
+    section { padding: 22px; }
+    .app-card { flex-direction: column; align-items: flex-start; }
+    .app-art { width: 112px; height: 112px; flex-basis: 112px; font-size: 56px; }
 }
 </style>
 </head>
-
 <body>
-<img src="IMG_20261026_001415_304.jpg"
-alt="Nazanin Miryahyaei" class="profile-photo">
+<img src="IMG_20261026_001415_304.jpg" alt="Nazanin Miryahyaei" class="profile-photo">
 <header>
     <h1>Nazanin Miryahyaei</h1>
     <p>Creativity • Technology • Art • Lifelong Learning</p>
     <p>Exploring ideas, creating possibilities, and learning along the way.</p>
 </header>
-
 <nav>
     <a href="#about">About</a>
     <a href="#projects">AI Projects</a>
+    <a href="#apps">My Apps</a>
     <a href="#writing">Writing</a>
     <a href="#interests">Interests</a>
     <a href="#contact">Contact</a>
 </nav>
-
 <main>
-
 <section id="about">
     <h2>About Me</h2>
-    <p>
-        Hello, I am Nazanin Miryahyaei.
-        I am passionate about learning, creativity,
-        mathematics, art, and exploring new possibilities
-        in technology.
-    </p>
-    <p>
-        This website is a space where I share my ideas,
-        experiments, creative projects, and personal journey
-        in the world of artificial intelligence and beyond.
-    </p>
+    <p>Hello, I am Nazanin Miryahyaei. I am passionate about learning, creativity, mathematics, art, and exploring new possibilities in technology.</p>
+    <p>This website is a space where I share my ideas, experiments, creative projects, and personal journey in the world of artificial intelligence and beyond.</p>
 </section>
 
 <section id="projects">
-    <h2>AI Projects & Experiments</h2>
-
+    <h2>AI Projects &amp; Experiments</h2>
     <div class="project">
         <h3>Smart Eating</h3>
-        <p>
-            An idea for using technology and artificial
-            intelligence to support smarter everyday choices.
-        </p>
+        <p>An idea for using technology and artificial intelligence to support smarter everyday choices.</p>
     </div>
-
     <div class="project">
         <h3>Creative AI Experiments</h3>
-        <p>
-            Exploring AI tools to create applications,
-            visual stories, animations, and new experiences.
-        </p>
+        <p>Exploring AI tools to create applications, visual stories, animations, and new experiences.</p>
+    </div>
+</section>
+
+<section id="apps">
+    <h2>My Apps</h2>
+    <p>Small creative projects that turn everyday ideas into useful digital experiences.</p>
+    <div class="app-card">
+        <div class="app-art" role="img" aria-label="Illustration of a meal on a plate">🍽️</div>
+        <div class="app-details">
+            <h3>چی بپزم؟ | What Should I Cook?</h3>
+            <p>A simple Android app that gives you a random Iranian food suggestion with a fun spinning-wheel experience. This is the first version of an ongoing project, with more dishes and features planned for future updates.</p>
+            <div class="app-links">
+                <a href="https://github.com/miryahyaei-lgtm/ChiBepazam">View app project</a>
+                <a href="https://github.com/miryahyaei-lgtm/ChiBepazam/actions">Android APK builds</a>
+            </div>
+        </div>
     </div>
 </section>
 
 <section id="writing">
-    <h2>Books & Writing</h2>
-
+    <h2>Books &amp; Writing</h2>
     <div class="project">
         <h3>Mindfulness and Conscious Living</h3>
-        <p>
-            Exploring the human mind, present-moment awareness,
-            meaningful choices, and living more consciously.
-        </p>
+        <p>Exploring the human mind, present-moment awareness, meaningful choices, and living more consciously.</p>
     </div>
 </section>
 
 <section id="interests">
-    <h2>Art, Music & Other Interests</h2>
-    <p>
-        Daf music, mathematics, creative expression,
-        storytelling, and the endless curiosity of learning.
-    </p>
+    <h2>Art, Music &amp; Other Interests</h2>
+    <p>Daf music, mathematics, creative expression, storytelling, and the endless curiosity of learning.</p>
 </section>
 
 <section id="contact">
     <h2>Contact</h2>
-    <p>
-        Thank you for visiting my website.
-        More projects and creative ideas will be shared here.
-    </p>
-    <p>
-        You can connect with me through my professional
-        and social media profiles.
-    </p>
+    <p>Thank you for visiting my website. More projects and creative ideas will be shared here.</p>
+    <p>You can connect with me through my professional and social media profiles.</p>
 </section>
+
 <section id="books">
   <h2>My Books</h2>
   <h3>زندگی در لحظه</h3>
-  <p>
-    دعوتی به مشاهده عمیق‌تر، خودشناسی و تجربه آگاهانه لحظه اکنون.
-  </p>
-  <a href="Zendegi%20dar%20lahzeh%20_nazanin_miryahyaei%20.pdf" download>
-    دانلود رایگان نسخه کامل PDF
-  </a>
-  <p>
-    <a href="https://t.me/nazaninmiryahyaei">
-      نسخه صوتی کتاب در تلگرام
-    </a>
-  </p>
+  <p>دعوتی به مشاهده عمیق‌تر، خودشناسی و تجربه آگاهانه لحظه اکنون.</p>
+  <a href="Zendegi%20dar%20lahzeh%20_nazanin_miryahyaei%20.pdf" download>دانلود رایگان نسخه کامل PDF</a>
+  <p><a href="https://t.me/nazaninmiryahyaei">نسخه صوتی کتاب در تلگرام</a></p>
 </section>
 </main>
-
 <footer>
     <p>Nazanin Miryahyaei</p>
     <p>Personal Website | Built with creativity and AI</p>
 </footer>
-
 </body>
 </html>
