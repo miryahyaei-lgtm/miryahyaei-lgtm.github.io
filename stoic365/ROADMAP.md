@@ -1,0 +1,70 @@
+# یک سال خرد | A Year of Wisdom
+## Product and curriculum roadmap
+
+**Purpose:** a bilingual, original 365-day practice in practical wisdom. Each daily session should take about 5–10 minutes and include a concise idea, a grounded reflection, a small exercise or action, and a question for private journaling.
+
+**Editorial independence:** This project is not a translation, adaptation, or companion reproduction of *The Daily Stoic* by Ryan Holiday and Stephen Hanselman. Do not copy its wording, daily sequence, chapter structure, or exercises. Use independently developed material informed by broadly documented Stoic philosophy and public-domain primary texts. Attribute any direct quotation and verify its translation.
+
+## Twelve-month curriculum map
+
+| Month | Theme | Intended learning arc |
+|---|---|---|
+| 1 | Attention and choice | Notice what is happening; distinguish events from judgments; identify the next available choice. |
+| 2 | Emotions and response | Name emotions without shame; create space before reacting; practise proportionate responses. |
+| 3 | Values and character | Clarify personal principles; align small decisions with integrity, courage, fairness, and moderation. |
+| 4 | Time and priorities | Face the limits of time; reduce distraction; give attention to what matters. |
+| 5 | Change and uncertainty | Build flexibility; prepare without catastrophizing; respond constructively to what changes. |
+| 6 | Difficulty and resilience | Meet setbacks with patience; separate pain from added interpretation; learn from friction. |
+| 7 | Relationships and community | Practise listening, fairness, boundaries, gratitude, and responsibility to others. |
+| 8 | Work and contribution | Focus on useful effort, craft, service, and sustainable commitments rather than applause. |
+| 9 | Desire and enoughness | Examine impulses, comparison, consumption, and the difference between needs and wants. |
+| 10 | Perspective and humility | Widen perspective, question certainty, accept correction, and remember our place in a larger whole. |
+| 11 | Reflection and self-leadership | Review habits, learn from mistakes, make deliberate commitments, and practise self-honesty. |
+| 12 | Integration and renewal | Connect the practices, design a personal philosophy of action, and prepare to begin again. |
+
+## Daily content standard
+
+Every day must have:
+1. A distinct title in Persian and English.
+2. An original central idea, expressed plainly and without presenting a modern paraphrase as an ancient quotation.
+3. A short reflection that adds nuance rather than repeating the title.
+4. A practical exercise that can genuinely be completed in 5–10 minutes.
+5. One small action to try in ordinary life.
+6. One open journaling question.
+7. Natural English that preserves the meaning and tone of the Persian without literal, awkward translation.
+
+Avoid repetitive templates disguised by changed titles. Vary the practices: observation, writing, rehearsal, conversation, prioritization, mindful pause, perspective-taking, and review. Do not moralize, promise emotional cures, or imply that every hardship is controllable.
+
+## Delivery and quality gates
+
+- Implement and review content in batches of 7–14 days.
+- Mark a day complete only when both languages and all daily elements are present and reviewed.
+- Keep a ledger of completed day ranges, pending ranges, and the latest verified commit.
+- Before exposing a day in the interface, verify its data shape and both language variants.
+- Test previous/next boundaries, day selection, Persian RTL and English LTR, note persistence, completion state, and small-screen layout after each integration.
+- Keep private notes local unless an explicitly consented, secure sync feature is designed. Explain local storage and its device/browser limits.
+- Preserve accessibility: semantic controls, visible focus, keyboard operation, readable contrast, and meaningful labels.
+- Do not claim the full 365-day program or public deployment is complete until independently verified.
+
+## Current verified baseline
+
+- The app prototype contains original bilingual content for days 1–7.
+- The prototype includes language switching, day navigation within the available content, local journal notes, and local completion tracking.
+- Days beyond the available content are intentionally not presented as finished placeholder entries.
+- Local browser storage is device/browser-specific; cloud synchronization is not currently provided.
+- The live GitHub Pages deployment has not yet been verified from this ledger.
+
+## Progress ledger
+
+| Scope | Status |
+|---|---|
+| Days 1–7 | Existing prototype content; review and regression-test during next integration |
+| Days 8–14 | Pending original bilingual drafting and integration |
+| Days 15–365 | Pending |
+| 12-month curriculum map | Defined in this document |
+| Accessibility and responsive QA | Ongoing; requires repeatable checks |
+| Export/backup for journal | Pending |
+| Offline/PWA | Deferred until core content and reliability are stable |
+| Live deployment verification | Pending |
+
+**Next implementation increment:** review the current app source and add days 8–14 as fully authored Persian/English entries, then validate navigation and persistence before committing.
