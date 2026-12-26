@@ -58,8 +58,8 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 
 | Scope | Status |
 |---|---|
-| Days 1–7 | Existing prototype content; review and regression-test during next integration |
-| Days 8–14 | Pending original bilingual drafting and integration |
+| Days 1–7 | Existing prototype content; retained and regression-tested during the second-week integration |
+| Days 8–14 | Complete: seven original bilingual entries integrated into the app; basic source-level checks passed |
 | Days 15–365 | Pending |
 | 12-month curriculum map | Defined in this document |
 | Accessibility and responsive QA | Ongoing; requires repeatable checks |
@@ -67,4 +67,6 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 | Offline/PWA | Deferred until core content and reliability are stable |
 | Live deployment verification | Pending |
 
-**Next implementation increment:** review the current app source and add days 8–14 as fully authored Persian/English entries, then validate navigation and persistence before committing.
+**Latest completed increment (2026-12-26):** added original bilingual entries for days 8–14. Topics include separating facts from assumptions, widening perspective, observing thoughts, considered responses, distinguishing needs from wants, keeping a small promise, and a non-punitive weekly review. Updated the available-day counter and removed modulo-based content wrapping so a day can never silently display another day's entry. Commit: `9df28358d96d20f3446399095d3c2320a497c746`.
+
+**Next implementation increment:** add robust day selection and a clear locked state for days 15–365; improve journal export/backup and storage error handling; then expand the next original content batch.
