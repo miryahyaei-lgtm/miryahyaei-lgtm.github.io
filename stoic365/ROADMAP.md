@@ -48,9 +48,9 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 
 ## Current verified baseline
 
-- The app prototype contains original bilingual content for days 1–7.
+- The app prototype contains original bilingual content for days 1–14 in Persian and English.
 - The prototype includes language switching, day navigation within the available content, local journal notes, and local completion tracking.
-- Days beyond the available content are intentionally not presented as finished placeholder entries.
+- Days beyond the available content are intentionally locked; the interface does not wrap or present placeholder entries as finished content.
 - Local browser storage is device/browser-specific; cloud synchronization is not currently provided.
 - The live GitHub Pages deployment has not yet been verified from this ledger.
 
@@ -58,15 +58,17 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 
 | Scope | Status |
 |---|---|
-| Days 1–7 | Existing prototype content; retained and regression-tested during the second-week integration |
+| Days 1–7 | Complete: original bilingual entries integrated in the prototype |
 | Days 8–14 | Complete: seven original bilingual entries integrated into the app; basic source-level checks passed |
-| Days 15–365 | Pending |
+| Days 15–365 | Pending; not exposed as complete in the app |
 | 12-month curriculum map | Defined in this document |
 | Accessibility and responsive QA | Ongoing; requires repeatable checks |
-| Export/backup for journal | Pending |
+| Journal export/backup | First JSON export implemented; import/restore and broader storage-error handling pending |
 | Offline/PWA | Deferred until core content and reliability are stable |
 | Live deployment verification | Pending |
 
 **Latest completed increment (2026-12-26):** added original bilingual entries for days 8–14. Topics include separating facts from assumptions, widening perspective, observing thoughts, considered responses, distinguishing needs from wants, keeping a small promise, and a non-punitive weekly review. Updated the available-day counter and removed modulo-based content wrapping so a day can never silently display another day's entry. Commit: `9df28358d96d20f3446399095d3c2320a497c746`.
 
-**Next implementation increment:** add robust day selection and a clear locked state for days 15–365; improve journal export/backup and storage error handling; then expand the next original content batch.
+**Latest verified increment (2026-12-27):** added a bilingual JSON backup export for all locally stored journal entries, completion-day IDs, current day, schema version, and export timestamp. The export is initiated by the user from the journal panel; no notes are transmitted. Corrected the Persian and English preview notices to state that 14 days are available and removed an accidental non-English typo from the further-reading note. Source-level checks confirmed 14 bilingual day records, the export control, schema marker, and corrected preview text. Commits: `e2b0ff19a3a1bb412724ac50d40f6411046659b0`, `d249c8ba38a90d707b3bbd53bfaf171c78b05d26`.
+
+**Next implementation increment:** add safe JSON import/restore with validation and duplicate/invalid-data handling; improve storage access error handling; then write and integrate days 15–21.
