@@ -48,7 +48,7 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 
 ## Current verified baseline
 
-- The app prototype contains original bilingual content for days 1–21 in Persian and English.
+- The app prototype contains original bilingual content for days 1–28 in Persian and English.
 - The prototype includes language switching, day navigation within the available content, local journal notes, and local completion tracking.
 - Days beyond the available content are intentionally locked; the interface does not wrap or present placeholder entries as finished content.
 - Local browser storage is device/browser-specific; cloud synchronization is not currently provided.
@@ -61,10 +61,10 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 | Days 1–7 | Complete: original bilingual entries integrated in the prototype |
 | Days 8–14 | Complete: seven original bilingual entries integrated into the app; basic source-level checks passed |
 | Days 15–21 | Complete: seven original bilingual entries integrated; month-two theme begins with emotional awareness and proportionate response |
-| Days 22–365 | Pending; not exposed as complete in the app |
+| Days 22–28 | Complete: seven original bilingual entries integrated; month-three values and character theme begins |\n| Days 29–365 | Pending; not exposed as complete in the app |
 | 12-month curriculum map | Defined in this document |
 | Accessibility and responsive QA | Ongoing; requires repeatable checks |
-| Journal export/backup | First JSON export implemented; import/restore and broader storage-error handling pending |
+| Journal export/backup | JSON export and validated JSON restore implemented; browser-level failure-mode testing remains pending |
 | Offline/PWA | Deferred until core content and reliability are stable |
 | Live deployment verification | Pending |
 
@@ -74,4 +74,6 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 
 **Latest completed increment (2026-12-27):** added seven original bilingual entries for days 15–21, opening the second monthly theme on emotions and responses. Topics: naming emotions, distinguishing intensity from instruction, attending to bodily state, examining fear, communicating hurt, patience with practice, and recognizing recurring triggers. The app now presents 21 prepared days. Primary background references consulted for general Stoic context: Epictetus, *The Enchiridion* (Project Gutenberg edition; public-domain-in-US notice) and the Stanford Encyclopedia of Philosophy overview. No passage was quoted or translated into app content; the daily writing is original. Source links: https://www.gutenberg.org/ebooks/45109 and https://plato.stanford.edu/entries/stoicism/. A subsequent syntax validation found an extra closing bracket in the day-data arrays; this was corrected. The complete embedded JavaScript now passes a parser check, and all 21 bilingual records are present.
 
-**Next implementation increment:** add safe JSON import/restore with validation and duplicate/invalid-data handling; improve storage access error handling; then write and integrate days 22–28. Browser-level interaction tests and live deployment verification remain outstanding.
+**Latest completed increment (2026-12-28):** added seven original bilingual entries for days 22–28, beginning the values-and-character theme. Topics: values as a compass, honesty with oneself, everyday courage, fairness in judgment, proportionate response, active listening, and commitment without applause. Added JSON restore for app-generated backups with schema, app identifier, file-size, note-key, note-value, and completion-day validation. Restore merges completion state and notes, with imported note values replacing matching keys; the current day is restored only when available. Added `stoic365/README.md` documenting use, local-only storage, privacy limits, backup/restore behavior, and deployment verification. Commits: `ea00429dcbda1c440a83839c696ea63c8d29f195`, `906434f9bcabac13022fba6a43539cb56fff24fc`, `96ab104cddf7dbb9129f8a232c9fc1971003984e`.
+
+**Next implementation increment:** improve storage access error handling and keyboard/accessibility states, then draft days 29–35. Browser-level interaction tests and live deployment verification remain outstanding.
