@@ -1,6 +1,6 @@
 # یک سال خرد | A Year of Wisdom
 
-A bilingual Persian/English daily reflection app. The current preview contains 28 original days; the remaining curriculum is intentionally unavailable until written and reviewed.
+A bilingual Persian/English daily reflection app. The current preview contains 35 original days; the remaining curriculum is intentionally unavailable until written and reviewed.
 
 ## Use
 
