@@ -1,10 +1,10 @@
 # یک سال خرد | A Year of Wisdom
 
-A bilingual Persian/English daily reflection app. The current preview contains 35 original days; the remaining curriculum is intentionally unavailable until written and reviewed.
+A bilingual Persian/English daily reflection app. The current preview contains 42 original days; the remaining curriculum is intentionally unavailable until written and reviewed.
 
 ## Use
 
-Open `index.html` in a modern browser or visit the project's GitHub Pages deployment if enabled. Use Previous/Next to move among prepared days and the language control to switch between Persian (RTL) and English (LTR). Save a note to mark the current day complete.
+Open `index.html` in a modern browser or visit the project's GitHub Pages deployment if enabled. Use Previous/Next or the prepared-day number control to move among available entries. Days 43–365 remain locked until their content is written and reviewed. Use the language control to switch between Persian (RTL) and English (LTR). Save a note to mark the current day complete.
 
 ## Journal privacy and storage
 
