@@ -48,7 +48,7 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 
 ## Current verified baseline
 
-- The app prototype contains original bilingual content for days 1–42 in Persian and English.
+- The app prototype contains original bilingual content for days 1–49 in Persian and English.
 - The prototype includes language switching, day navigation within the available content, local journal notes, and local completion tracking.
 - Days beyond the available content are intentionally locked; the interface does not wrap or present placeholder entries as finished content.
 - Local browser storage is device/browser-specific; cloud synchronization is not currently provided.
@@ -63,7 +63,7 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 | Days 15–21 | Complete: seven original bilingual entries integrated; month-two theme begins with emotional awareness and proportionate response |
 | Days 22–28 | Complete: seven original bilingual entries integrated; values-and-character theme begins |
 | Days 29–35 | Complete: seven original bilingual entries integrated; principles, honesty, courage, fairness, proportion, listening, and quiet commitment |
-| Days 36–42 | Complete: seven original bilingual entries integrated; days 43–365 remain pending and locked |
+| Days 36–42 | Complete: seven original bilingual entries integrated |\n| Days 43–49 | Complete: seven original bilingual entries integrated; days 50–365 remain pending and locked |
 | 12-month curriculum map | Defined in this document |
 | Accessibility and responsive QA | Ongoing; requires repeatable checks |
 | Journal export/backup | JSON export and validated JSON restore implemented; browser-level failure-mode testing remains pending |
@@ -87,3 +87,4 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 
 
 **Latest completed increment (2026-12-30):** added seven original bilingual entries for days 36–42, continuing the values-and-character theme. Topics: recognizing values in action, conflicts between values, responsibility without self-blame, asking for help, aligning words and actions, receiving feedback, and a weekly character review. Added a direct day-jump control limited to prepared entries, with Persian/English labels and a clear notice that days 43–365 are still being written. The day picker validates integer input and supports Enter; the app retains the previous/next boundary guards and does not wrap content. GitHub commit: `0500297eb4543197b90ac7383e74838cc33ef12d`. Source verification after commit confirmed 42 bilingual records, day 42 content, both language variants of the picker, locked-range notice, dynamic max, and absence of modulo wrapping. Browser interaction and Pages deployment are not verified in this run.
+\n\n**Latest completed increment (2026-12-31):** added seven original bilingual entries for days 43–49. Topics: reflection into action, preparation without catastrophizing, flexibility, helping without controlling, respecting energy limits, peace with unfinished work, and reviewing plans without judging personal worth. Updated the day-jump input's initial maximum; the runtime also sets it from the available content count. Source-level checks confirmed 49 bilingual records and the prepared-day boundary. Browser interaction and live Pages deployment remain unverified. Commit: `5e0898532a08a213ab10f1b98aa53ec0b9b841f4`.\n
