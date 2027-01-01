@@ -1,6 +1,6 @@
 # یک سال خرد | A Year of Wisdom
 
-A bilingual Persian/English daily reflection app. The current preview contains 49 original days; the remaining curriculum is intentionally unavailable until written and reviewed.
+A bilingual Persian/English daily reflection app. The current preview contains 56 original days; the remaining curriculum is intentionally unavailable until written and reviewed.
 
 ## Use
 
@@ -37,3 +37,8 @@ GitHub Pages publishing must be configured for the repository's publishing branc
 ## Editorial note
 
 Daily entries are independently written. The Daily Stoic by Ryan Holiday and Stephen Hanselman is listed only as optional further reading; its text, sequence, and exercises are not reproduced here.
+
+
+## Current content status (1 January 2027)
+
+The app currently includes 56 original bilingual daily entries. Days 57–365 remain locked until both language versions and all practice elements have been written and reviewed. The latest content increment is recorded in the roadmap.
