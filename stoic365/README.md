@@ -1,10 +1,10 @@
 # یک سال خرد | A Year of Wisdom
 
-A bilingual Persian/English daily reflection app. The current preview contains 56 original days; the remaining curriculum is intentionally unavailable until written and reviewed.
+A bilingual Persian/English daily reflection app. The current preview contains 63 original days; the remaining curriculum is intentionally unavailable until written and reviewed.
 
 ## Use
 
-Open `index.html` in a modern browser or visit the project's GitHub Pages deployment if enabled. Use Previous/Next or the prepared-day number control to move among available entries. Days 50–365 remain locked until their content is written and reviewed. Use the language control to switch between Persian (RTL) and English (LTR). Save a note to mark the current day complete.
+Open `index.html` in a modern browser or visit the project's GitHub Pages deployment if enabled. Use Previous/Next or the prepared-day number control to move among available entries. Days 64–365 remain locked until their content is written and reviewed. Use the language control to switch between Persian (RTL) and English (LTR). Save a note to mark the current day complete.
 
 ## Journal privacy and storage
 
@@ -39,6 +39,6 @@ GitHub Pages publishing must be configured for the repository's publishing branc
 Daily entries are independently written. The Daily Stoic by Ryan Holiday and Stephen Hanselman is listed only as optional further reading; its text, sequence, and exercises are not reproduced here.
 
 
-## Current content status (1 January 2027)
+## Current content status (2 January 2027)
 
-The app currently includes 56 original bilingual daily entries. Days 57–365 remain locked until both language versions and all practice elements have been written and reviewed. The latest content increment is recorded in the roadmap.
+The app currently includes 63 original bilingual daily entries. Days 64–365 remain locked until both language versions and all practice elements have been written and reviewed. The latest content increment is recorded in the roadmap.
