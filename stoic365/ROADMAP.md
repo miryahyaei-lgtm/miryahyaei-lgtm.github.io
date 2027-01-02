@@ -48,7 +48,7 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 
 ## Current verified baseline
 
-- The app prototype contains original bilingual content for days 1–49 in Persian and English.
+- The app prototype contains original bilingual content for days 1–63 in Persian and English.
 - The prototype includes language switching, day navigation within the available content, local journal notes, and local completion tracking.
 - Days beyond the available content are intentionally locked; the interface does not wrap or present placeholder entries as finished content.
 - Local browser storage is device/browser-specific; cloud synchronization is not currently provided.
@@ -63,7 +63,7 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 | Days 15–21 | Complete: seven original bilingual entries integrated; month-two theme begins with emotional awareness and proportionate response |
 | Days 22–28 | Complete: seven original bilingual entries integrated; values-and-character theme begins |
 | Days 29–35 | Complete: seven original bilingual entries integrated; principles, honesty, courage, fairness, proportion, listening, and quiet commitment |
-| Days 36–42 | Complete: seven original bilingual entries integrated |\n| Days 43–49 | Complete: seven original bilingual entries integrated |\n| Days 50–56 | Complete: seven original bilingual entries integrated; days 57–365 remain pending and locked |
+| Days 36–42 | Complete: seven original bilingual entries integrated |\n| Days 43–49 | Complete: seven original bilingual entries integrated |\n| Days 50–56 | Complete: seven original bilingual entries integrated; days 57–365 remain pending and locked |\n| Days 57–63 | Complete: seven original bilingual entries on listening, boundaries, gratitude, disagreement, asking for help, community contribution, and fair relationship review |
 | 12-month curriculum map | Defined in this document |
 | Accessibility and responsive QA | Ongoing; requires repeatable checks |
 | Journal export/backup | JSON export and validated JSON restore implemented; browser-level failure-mode testing remains pending |
@@ -90,3 +90,8 @@ Avoid repetitive templates disguised by changed titles. Vary the practices: obse
 \n\n**Latest completed increment (2026-12-31):** added seven original bilingual entries for days 43–49. Topics: reflection into action, preparation without catastrophizing, flexibility, helping without controlling, respecting energy limits, peace with unfinished work, and reviewing plans without judging personal worth. Updated the day-jump input's initial maximum; the runtime also sets it from the available content count. Source-level checks confirmed 49 bilingual records and the prepared-day boundary. Browser interaction and live Pages deployment remain unverified. Commit: `5e0898532a08a213ab10f1b98aa53ec0b9b841f4`.\n
 
 **Latest completed increment (2027-01-01):** added seven original bilingual entries for days 50–56, extending the resilience and difficulty theme. Topics: treating failure as information, staying with brief safe discomfort, restarting after interruption, making clear requests, everyday resilience, accompanying a difficult day, and reviewing lessons from difficulty. Updated the prepared-day input maximum and locked-range copy to day 57 onward, and corrected the preview notice to 56 days. GitHub commit: `d827fe5941485937166c2346928ac10af9cec392`. Source-level verification confirmed 56 bilingual day records and the new range labels. Browser interaction and live Pages deployment remain unverified.
+
+
+**Latest completed increment (2027-01-02):** added seven original bilingual entries for days 57–63, beginning the relationships and community theme. Topics: listening before responding, healthy boundaries, specific gratitude, disagreement without hostility, timely help-seeking, contribution to shared spaces, and fair relationship review. Corrected stale Persian preview copy (35 days), stale locked-range copy (43 onward), and the Persian practice-duration label; updated both language preview counts and the initial day-jump maximum to 63. Commit: `7d95ab6c846dc53bafda841aa36314292abcd873`. Source-level verification is recorded below; browser interaction and live Pages deployment remain pending.
+
+**Current next step:** add automated, repeatable browser checks for day navigation, language direction, storage/backup restore and mobile layout. Continue with days 64–70 only after reviewing the new batch for distinctness and completeness.
